@@ -21,7 +21,9 @@ Dragon Ball Xenoverse 2 (Steam) için Türkçe çeviri yaması. Menüler, arayü
 | `XV2_Turkce_Yama_v1.1.zip` | Modsuz oyun (Steam 1.27) |
 | `XV2_Turkce_Yama_v1.1_Revamp_5.2.1.zip` | **Revamp 5.2.1** kurulu oyun (1.27). Revamp'in eklediği görevler ve açıklamalar da Türkçe |
 
-🛡️ [VirusTotal tarama sonucu](https://www.virustotal.com/gui/file/baa693de837292b5668acede9c1286e31b40438e0e7b9c34103a977be3defff7) — pakette program (exe) yok, sadece oyun dosyaları.
+🛡️ VirusTotal tarama sonuçları — paketlerde program (exe) yok, sadece oyun dosyaları:
+- [Normal paket](https://www.virustotal.com/gui/file/baa693de837292b5668acede9c1286e31b40438e0e7b9c34103a977be3defff7)
+- [Revamp 5.2.1 paketi](https://www.virustotal.com/gui/file/bb52ad52fec590f9d2cd23d6ca0c7c3b8f5b66ba6e28ad0c47adee85d91c1bc1)
 
 ## Ekran görüntüleri
 
