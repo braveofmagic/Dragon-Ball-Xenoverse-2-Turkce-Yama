@@ -4,9 +4,25 @@
 
 Dragon Ball Xenoverse 2 (Steam) için Türkçe çeviri yaması. Menüler, arayüz, lobi, hikaye modu, Parallel Quest ve savaş diyalogları Türkçe.
 
+> 💸 **Bu yama tamamen ücretsizdir.** Türkçe yamayı parayla satanlara inat, herkes ücretsiz oynayabilsin diye hazırladım. Bir yerde parayla satıldığını görürseniz almayın, buradan ücretsiz indirin.
+
 ## İndir
 
 👉 [Son sürümü indir (Releases)](../../releases/latest) — `XV2_Turkce_Yama_v1.1.zip`
+
+🛡️ [VirusTotal tarama sonucu](https://www.virustotal.com/gui/file/baa693de837292b5668acede9c1286e31b40438e0e7b9c34103a977be3defff7) — pakette program (exe) yok, sadece oyun dosyaları.
+
+## Ekran görüntüleri
+
+![Savaş içi diyalog](gorseller/01_savas_diyalogu.jpg)
+
+![Parallel Quest](gorseller/02_parallel_quest.jpg)
+
+![Harita](gorseller/03_harita.jpg)
+
+![Karakter seçimi](gorseller/04_karakter_secimi.jpg)
+
+![Skill Shop](gorseller/05_skill_shop.jpg)
 
 ## Ne çevrildi?
 
