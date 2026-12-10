@@ -36,18 +36,21 @@ Skill, item, karakter ve mod isimleri bilerek İngilizce bırakıldı.
 
 ## Kurulum
 
-1. Zip'i açın, `XV2_Turkce_Yama.exe`'yi çalıştırın (yönetici izni ister).
-2. Oyun klasörü otomatik bulunur; bulunamazsa **Gözat** ile `DB Xenoverse 2` klasörünü seçin.
-3. **Yamayı Kur** butonuna basın.
+Pakette program (exe) yok, sadece oyunun metin ve görsel dosyaları var.
+
+1. Oyun klasörünü açın: Steam'de oyuna sağ tık → **Yönet** → **Yerel dosyalara göz at**.
+2. Başka mod kullanıyorsanız önce oyun klasöründeki `data` klasörünün bir kopyasını yedekleyin.
+3. Zip'teki `data` klasörünü oyun klasörünün içine sürükleyin, sorarsa **Dosyaları değiştir** deyin.
+4. Oyunu açın.
 
 ## Kaldırma
 
-Aynı programı açıp **Yamayı Kaldır** deyin. Değişen her dosyanın yedeği `TurkceYama_Yedek` klasörüne alınır; kaldırınca oyun eski haline döner.
+`KALDIRMA_LISTESI.txt` dosyasındaki dosyaları oyun klasöründen silin ya da kurulumdan önce aldığınız `data` yedeğini geri koyun.
 
 ## Notlar
 
 - Oyun yazı tipi Türkçe harfleri göstermediği için oyun içi metinler c, g, i, o, s, u ile yazıldı.
-- Sadece orijinal oyun dosyaları çevrildi; modların (Revamp vb.) eklediği metinler dahil değil.
+- Sadece orijinal oyun dosyaları çevrildi; modların (Revamp vb.) eklediği metinler dahil değil. Metin değiştiren modlarla birlikte kullanılırsa bazı yazılar çakışabilir.
 - Hata veya yazım yanlışı bulursanız [Issues](../../issues) kısmından ya da Discord'dan (`BraveOfMagic`) bildirin.
 
 ## Sürüm geçmişi
