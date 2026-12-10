@@ -40,8 +40,6 @@ Skill, item, karakter ve mod isimleri bilerek İngilizce bırakıldı.
 2. Oyun klasörü otomatik bulunur; bulunamazsa **Gözat** ile `DB Xenoverse 2` klasörünü seçin.
 3. **Yamayı Kur** butonuna basın.
 
-v1.0 kuruluysa ayrıca kaldırmanıza gerek yok; v1.1 eskisini kaldırıp yenisini kurar.
-
 ## Kaldırma
 
 Aynı programı açıp **Yamayı Kaldır** deyin. Değişen her dosyanın yedeği `TurkceYama_Yedek` klasörüne alınır; kaldırınca oyun eski haline döner.
@@ -54,8 +52,7 @@ Aynı programı açıp **Yamayı Kaldır** deyin. Değişen her dosyanın yedeğ
 
 ## Sürüm geçmişi
 
-- **v1.1** — Hikaye ve savaş diyalogları çevrildi (94 dosya, 15.158 satır). Kurulum programı eski sürümü otomatik kaldırıyor.
-- **v1.0** — Menüler, arayüz, lobi, açıklamalar, başlık ekranı.
+- **v1.1** — İlk yayın: menüler, arayüz, lobi, açıklamalar, başlık ekranı, hikaye ve savaş diyalogları.
 
 ---
 Bu yama hayran yapımıdır; Bandai Namco ile ilgisi yoktur. Dragon Ball Xenoverse 2 ve ilgili tüm haklar sahiplerine aittir.
