@@ -12,7 +12,14 @@ Dragon Ball Xenoverse 2 (Steam) için Türkçe çeviri yaması. Menüler, arayü
 
 ## İndir
 
-👉 [Son sürümü indir (Releases)](../../releases/latest) — `XV2_Turkce_Yama_v1.1.zip`
+👉 [Son sürümü indir (Releases)](../../releases/latest)
+
+İki paket var, oyununuza uygun olanı indirin:
+
+| Paket | Kimin için |
+|---|---|
+| `XV2_Turkce_Yama_v1.1.zip` | Modsuz oyun (Steam 1.27) |
+| `XV2_Turkce_Yama_v1.1_Revamp_5.2.1.zip` | **Revamp 5.2.1** kurulu oyun (1.27). Revamp'in eklediği görevler ve açıklamalar da Türkçe |
 
 🛡️ [VirusTotal tarama sonucu](https://www.virustotal.com/gui/file/baa693de837292b5668acede9c1286e31b40438e0e7b9c34103a977be3defff7) — pakette program (exe) yok, sadece oyun dosyaları.
 
@@ -67,15 +74,22 @@ Pakette program (exe) yok, sadece oyunun metin ve görsel dosyaları var.
 
 `KALDIRMA_LISTESI.txt` dosyasındaki dosyaları oyun klasöründen silin ya da kurulumdan önce aldığınız `data` yedeğini geri koyun.
 
+## Revamp sürümü
+
+- Sadece **Revamp 5.2.1 + oyun 1.27** için hazırlandı; farklı Revamp sürümünde bazı yazılar bozuk görünebilir.
+- Kurmadan önce oyun klasöründeki `data` klasörünü mutlaka yedekleyin, sonra zip'teki `data` klasörünü oyun klasörüne sürükleyip **Dosyaları değiştir** deyin.
+- Kaldırmak için `data` yedeğinizi geri koyun ya da Revamp'i yeniden kurun. **Dosyaları silerek kaldırmayın**, Revamp'in yazıları kaybolur.
+- Revamp modu kendi yapımcısına aittir; bu paket sadece metinlerini Türkçeye çevirir.
+
 ## Notlar
 
 - Oyun yazı tipi Türkçe harfleri göstermediği için oyun içi metinler c, g, i, o, s, u ile yazıldı.
-- Sadece orijinal oyun dosyaları çevrildi; modların (Revamp vb.) eklediği metinler dahil değil. Metin değiştiren modlarla birlikte kullanılırsa bazı yazılar çakışabilir.
+- Normal paket modsuz oyun içindir; Revamp kullanıyorsanız Revamp paketini kurun. Başka metin değiştiren modlarla birlikte kullanılırsa bazı yazılar çakışabilir.
 - Hata veya yazım yanlışı bulursanız [Issues](../../issues) kısmından ya da Discord'dan (`BraveOfMagic`) bildirin.
 
 ## Sürüm geçmişi
 
-- **v1.1** — İlk yayın: menüler, arayüz, lobi, açıklamalar, başlık ekranı, hikaye ve savaş diyalogları.
+- **v1.1** — İlk yayın: menüler, arayüz, lobi, açıklamalar, başlık ekranı, hikaye ve savaş diyalogları. Ayrıca Revamp 5.2.1 paketi.
 
 ---
 Bu yama hayran yapımıdır; Bandai Namco ile ilgisi yoktur. Dragon Ball Xenoverse 2 ve ilgili tüm haklar sahiplerine aittir.
