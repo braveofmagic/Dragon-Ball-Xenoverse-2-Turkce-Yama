@@ -79,6 +79,7 @@ Pakette program (exe) yok, sadece oyunun metin ve görsel dosyaları var.
 - Sadece **Revamp 5.2.1 + oyun 1.27** için hazırlandı; farklı Revamp sürümünde bazı yazılar bozuk görünebilir.
 - Kurmadan önce oyun klasöründeki `data` klasörünü mutlaka yedekleyin, sonra zip'teki `data` klasörünü oyun klasörüne sürükleyip **Dosyaları değiştir** deyin.
 - Kaldırmak için `data` yedeğinizi geri koyun ya da Revamp'i yeniden kurun. **Dosyaları silerek kaldırmayın**, Revamp'in yazıları kaybolur.
+- Revamp'in orijinal yapımcıları modu **5.1.1** sürümüne kadar güncelledi. Güncel oyuna (1.27) göre ayarlanmış **Revamp 5.2.1** sürümünü **ContonMods** hazırladı; [buradan ücretsiz indirebilirsiniz](https://www.patreon.com/cw/ContonMods).
 - Revamp modu kendi yapımcısına aittir; bu paket sadece metinlerini Türkçeye çevirir.
 
 ## Notlar
